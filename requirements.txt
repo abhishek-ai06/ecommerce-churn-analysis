@@ -1,0 +1,9 @@
+# Python 3.11. Versions match the environment used to produce the numbers in the README.
+pandas==2.3.3
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.2.2
+matplotlib==3.8.0
+openpyxl
+statsmodels
+jupyter
