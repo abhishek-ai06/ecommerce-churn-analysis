@@ -167,4 +167,4 @@ The data comes from the Kaggle dataset [Ecommerce Customer Churn Analysis and Pr
 
 ## Author
 
-**Abhishek M** | [GitHub](https://github.com/abhishek-ai06) | LinkedIn: *add your profile link here*
+**Abhishek M** | [GitHub](https://github.com/abhishek-ai06) | LinkedIn: https://www.linkedin.com/in/abhishekm66/
